@@ -62,6 +62,7 @@
               <span class="label">Customer Favorite</span>
               <div class="card-title"><h3>Butter Croissant</h3><span class="price">$4</span></div>
               <p>Crisp, flaky layers with a soft, buttery center.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Butter%20Croissant">Enquire About This Product</a>
             </div>
           </article>
           <article class="card">
@@ -69,6 +70,7 @@
             <div class="card-body">
               <div class="card-title"><h3>Artisan Sourdough Bread</h3><span class="price">$8</span></div>
               <p>Slow-fermented, with a chewy crumb and crackling crust.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Artisan%20Sourdough%20Bread">Enquire About This Product</a>
             </div>
           </article>
           <article class="card">
@@ -76,6 +78,7 @@
             <div class="card-body">
               <div class="card-title"><h3>Chocolate Cake</h3><span class="price">$6</span></div>
               <p>Moist chocolate sponge under silky chocolate frosting.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Chocolate%20Cake">Enquire About This Product</a>
             </div>
           </article>
           <article class="card">
@@ -83,6 +86,7 @@
             <div class="card-body">
               <div class="card-title"><h3>Blueberry Muffin</h3><span class="price">$4</span></div>
               <p>Tender crumb bursting with juicy blueberries.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Blueberry%20Muffin">Enquire About This Product</a>
             </div>
           </article>
           <article class="card">
@@ -91,6 +95,7 @@
               <span class="label">Customer Favorite</span>
               <div class="card-title"><h3>Cinnamon Roll</h3><span class="price">$5</span></div>
               <p>Warm cinnamon swirls finished with a sweet glaze.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Cinnamon%20Roll">Enquire About This Product</a>
             </div>
           </article>
           <article class="card">
@@ -98,6 +103,7 @@
             <div class="card-body">
               <div class="card-title"><h3>Chocolate Chip Cookies</h3><span class="price">$3</span></div>
               <p>Crisp edges, chewy middles and plenty of chocolate.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Chocolate%20Chip%20Cookies">Enquire About This Product</a>
             </div>
           </article>
         </div>
@@ -132,10 +138,11 @@
           <h2>We'd Love to Hear From You</h2>
           <p>Have a question, craving something special, or planning an order? Get in touch with us.</p>
         </div>
+        <p class="demo-notice">Demo Website – Sample Business Information</p>
         <div class="contact">
           <div class="contact-card">
             <h3>Golden Crust Bakery</h3>
-            <address>123 Main Street, Austin, TX 78701, USA</address>
+            <address class="js-address">123 Main Street, Austin, TX 78701, USA</address>
             <p>Phone: <a class="js-phone" href="tel:+15125550148">+1 (512) 555-0148</a></p>
             <p>Email: <a class="js-email" href="mailto:hello@goldencrustbakery.example">hello@goldencrustbakery.example</a></p>
             <h3>Opening hours</h3>
@@ -145,9 +152,33 @@
               <dt>Sunday</dt><dd>8:00 AM – 2:00 PM</dd>
             </dl>
             <a class="btn btn-primary js-order" href="mailto:hello@goldencrustbakery.example">Contact Us to Order</a>
+            <p class="order-note" role="status">Email links open your email app. Nothing is sent until you press Send.</p>
           </div>
-          <iframe class="map" title="Map showing 123 Main Street, Austin, Texas" src="https://www.google.com/maps?q=123+Main+Street,+Austin,+TX+78701&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <iframe class="map" title="Map of the sample demo address" src="https://www.google.com/maps?q=123+Main+Street,+Austin,+TX+78701&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
+        <form class="enquiry" novalidate>
+          <h3>Send an enquiry</h3>
+          <p>All fields are required.</p>
+          <div class="field">
+            <label for="name">Customer Name</label>
+            <input id="name" name="name" autocomplete="name" maxlength="100" required aria-describedby="name-error">
+            <span class="error" id="name-error"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="150" required aria-describedby="email-error">
+            <span class="error" id="email-error"></span>
+          </div>
+          <div class="field">
+            <label for="message">Order Enquiry</label>
+            <textarea id="message" name="message" rows="5" maxlength="2000" required aria-describedby="message-error"></textarea>
+            <span class="error" id="message-error"></span>
+          </div>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+          <button class="btn btn-primary" type="submit" disabled>Submit Enquiry</button>
+          <p class="form-status" role="status"></p>
+          <noscript><p>This form needs JavaScript. Please use the email link instead.</p></noscript>
+        </form>
       </div>
     </section>
   </main>
