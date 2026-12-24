@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golden Crust Bakery | Neighborhood Bakery in Austin, TX</title>
+  <meta name="description" content="Golden Crust Bakery is a neighborhood bakery in Austin, Texas, with fresh croissants, sourdough bread, cakes, muffins and cookies.">
+  <meta name="theme-color" content="#493326">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Golden Crust Bakery | Austin, TX">
+  <meta property="og:description" content="Freshly baked. Made with love.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&h=630&q=75">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥐</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="#home">Golden Crust Bakery</a>
+      <nav id="nav-menu" class="nav-menu" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary btn-small js-order" href="mailto:hello@goldencrustbakery.example">Order Now</a>
+      <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1800&q=75" alt="Golden, crusty loaves of freshly baked artisan bread" width="1800" height="1200" fetchpriority="high">
+      <div class="container hero-content">
+        <h1>Freshly Baked. Made with Love.</h1>
+        <p>From buttery croissants to freshly baked artisan bread, discover the simple joy of handcrafted goodness at Golden Crust Bakery.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="#menu">Explore Our Menu</a>
+          <a class="btn btn-outline js-order" href="mailto:hello@goldencrustbakery.example">Order Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Fresh From Our Oven</h2>
+          <p>Discover the treats our customers come back for.</p>
+        </div>
+        <div class="products">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&h=600&q=75" alt="Flaky golden butter croissants" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <span class="label">Customer Favorite</span>
+              <div class="card-title"><h3>Butter Croissant</h3><span class="price">$4</span></div>
+              <p>Crisp, flaky layers with a soft, buttery center.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Butter%20Croissant">Enquire About This Product</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=800&h=600&q=75" alt="Round artisan sourdough loaf with a crackling crust" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <div class="card-title"><h3>Artisan Sourdough Bread</h3><span class="price">$8</span></div>
+              <p>Slow-fermented, with a chewy crumb and crackling crust.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Artisan%20Sourdough%20Bread">Enquire About This Product</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&h=600&q=75" alt="Rich layered chocolate cake with chocolate icing" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <div class="card-title"><h3>Chocolate Cake</h3><span class="price">$6</span></div>
+              <p>Moist chocolate sponge under silky chocolate frosting.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Chocolate%20Cake">Enquire About This Product</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&w=800&h=600&q=75" alt="Freshly baked muffins with golden domed tops" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <div class="card-title"><h3>Blueberry Muffin</h3><span class="price">$4</span></div>
+              <p>Tender crumb bursting with juicy blueberries.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Blueberry%20Muffin">Enquire About This Product</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=800&h=600&q=75" alt="Swirled cinnamon rolls fresh from the oven" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <span class="label">Customer Favorite</span>
+              <div class="card-title"><h3>Cinnamon Roll</h3><span class="price">$5</span></div>
+              <p>Warm cinnamon swirls finished with a sweet glaze.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Cinnamon%20Roll">Enquire About This Product</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&h=600&q=75" alt="Stack of chocolate chip cookies" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <div class="card-title"><h3>Chocolate Chip Cookies</h3><span class="price">$3</span></div>
+              <p>Crisp edges, chewy middles and plenty of chocolate.</p>
+              <a class="btn btn-secondary js-enquire" href="mailto:hello@goldencrustbakery.example?subject=Order%20enquiry%3A%20Chocolate%20Chip%20Cookies">Enquire About This Product</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-beige">
+      <div class="container about">
+        <img src="https://images.unsplash.com/photo-1556217477-d325251ece38?auto=format&fit=crop&w=900&h=1100&q=75" alt="Baking in progress at the bakery" width="900" height="1100" loading="lazy">
+        <div>
+          <h2>A Little Love in Every Bite</h2>
+          <p>At Golden Crust Bakery, we believe the best moments in life are made a little sweeter with something freshly baked. Inspired by traditional baking and a love for quality ingredients, we prepare every treat with care, passion, and attention to detail.</p>
+          <p>Stop in for your morning pastry, pick up bread for the table, or ask us about something sweet for your next gathering.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading"><h2>Why Our Customers Love Us</h2></div>
+        <div class="benefits">
+          <div><span class="icon" aria-hidden="true">🌅</span><h3>Freshly Baked Daily</h3><p>Every morning begins with fresh batches of delicious baked goods.</p></div>
+          <div><span class="icon" aria-hidden="true">🌾</span><h3>Quality Ingredients</h3><p>We believe great baking starts with carefully selected ingredients.</p></div>
+          <div><span class="icon" aria-hidden="true">🤲</span><h3>Handmade With Care</h3><p>Every creation is prepared with attention, passion and a personal touch.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-beige">
+      <div class="container">
+        <div class="section-heading">
+          <h2>We'd Love to Hear From You</h2>
+          <p>Have a question, craving something special, or planning an order? Get in touch with us.</p>
+        </div>
+        <p class="demo-notice">Demo Website – Sample Business Information</p>
+        <div class="contact">
+          <div class="contact-card">
+            <h3>Golden Crust Bakery</h3>
+            <address class="js-address">123 Main Street, Austin, TX 78701, USA</address>
+            <p>Phone: <a class="js-phone" href="tel:+15125550148">+1 (512) 555-0148</a></p>
+            <p>Email: <a class="js-email" href="mailto:hello@goldencrustbakery.example">hello@goldencrustbakery.example</a></p>
+            <h3>Opening hours</h3>
+            <dl class="hours">
+              <dt>Monday–Friday</dt><dd>7:00 AM – 6:00 PM</dd>
+              <dt>Saturday</dt><dd>8:00 AM – 5:00 PM</dd>
+              <dt>Sunday</dt><dd>8:00 AM – 2:00 PM</dd>
+            </dl>
+            <a class="btn btn-primary js-order" href="mailto:hello@goldencrustbakery.example">Contact Us to Order</a>
+            <p class="order-note" role="status">Email links open your email app. Nothing is sent until you press Send.</p>
+          </div>
+          <iframe class="map" title="Map of the sample demo address" src="https://www.google.com/maps?q=123+Main+Street,+Austin,+TX+78701&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <form class="enquiry" novalidate>
+          <h3>Send an enquiry</h3>
+          <p>All fields are required.</p>
+          <div class="field">
+            <label for="name">Customer Name</label>
+            <input id="name" name="name" autocomplete="name" maxlength="100" required aria-describedby="name-error">
+            <span class="error" id="name-error"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="150" required aria-describedby="email-error">
+            <span class="error" id="email-error"></span>
+          </div>
+          <div class="field">
+            <label for="message">Order Enquiry</label>
+            <textarea id="message" name="message" rows="5" maxlength="2000" required aria-describedby="message-error"></textarea>
+            <span class="error" id="message-error"></span>
+          </div>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+          <button class="btn btn-primary" type="submit" disabled>Submit Enquiry</button>
+          <p class="form-status" role="status"></p>
+          <noscript><p>This form needs JavaScript. Please use the email link instead.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo">Golden Crust Bakery</p>
+        <p>A neighborhood bakery making handmade treats in Austin, Texas.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+      <ul aria-label="Social media (demo placeholders)">
+        <li><a href="#" data-placeholder>Instagram (demo)</a></li>
+        <li><a href="#" data-placeholder>Facebook (demo)</a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Golden Crust Bakery. Demonstration website.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
